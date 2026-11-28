@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="530" viewBox="0 0 960 530" font-family="'Segoe UI',Arial,sans-serif">
+  <defs>
+    <marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#5b5e68"/>
+    </marker>
+  </defs>
+  <rect width="960" height="530" fill="#ffffff"/>
+
+  <!-- Kullanıcı -->
+  <rect x="40" y="40" width="180" height="64" rx="8" fill="#f4f4f6" stroke="#c9cbd2"/>
+  <text x="130" y="68" text-anchor="middle" font-size="16" font-weight="600" fill="#17181c">Tarayıcı</text>
+  <text x="130" y="88" text-anchor="middle" font-size="12.5" fill="#5b5e68">kullanıcı / önizleme botları</text>
+
+  <!-- Nginx -->
+  <rect x="300" y="40" width="200" height="64" rx="8" fill="#f4f4f6" stroke="#c9cbd2"/>
+  <text x="400" y="68" text-anchor="middle" font-size="16" font-weight="600" fill="#17181c">Nginx</text>
+  <text x="400" y="88" text-anchor="middle" font-size="12.5" fill="#5b5e68">ters vekil · Let's Encrypt SSL</text>
+
+  <line x1="220" y1="72" x2="296" y2="72" stroke="#5b5e68" stroke-width="2" marker-end="url(#ok)"/>
+  <text x="258" y="64" text-anchor="middle" font-size="12" fill="#5b5e68" stroke="#ffffff" stroke-width="4" paint-order="stroke">HTTPS</text>
+
+  <!-- Uygulama -->
+  <rect x="240" y="150" width="440" height="300" rx="10" fill="#fff8ea" stroke="#e8b04b" stroke-width="2"/>
+  <text x="460" y="178" text-anchor="middle" font-size="16" font-weight="700" fill="#17181c">Spring Boot uygulaması (Docker)</text>
+
+  <rect x="264" y="196" width="190" height="52" rx="6" fill="#ffffff" stroke="#d9c08a"/>
+  <text x="359" y="218" text-anchor="middle" font-size="14" font-weight="600" fill="#17181c">web/</text>
+  <text x="359" y="236" text-anchor="middle" font-size="12" fill="#5b5e68">Controller · Thymeleaf</text>
+
+  <rect x="466" y="196" width="190" height="52" rx="6" fill="#ffffff" stroke="#d9c08a"/>
+  <text x="561" y="218" text-anchor="middle" font-size="14" font-weight="600" fill="#17181c">service/</text>
+  <text x="561" y="236" text-anchor="middle" font-size="12" fill="#5b5e68">İş mantığı · analizler</text>
+
+  <rect x="264" y="262" width="190" height="52" rx="6" fill="#ffffff" stroke="#d9c08a"/>
+  <text x="359" y="284" text-anchor="middle" font-size="14" font-weight="600" fill="#17181c">riot/</text>
+  <text x="359" y="302" text-anchor="middle" font-size="12" fill="#5b5e68">API istemcisi · rate limiter</text>
+
+  <rect x="466" y="262" width="190" height="52" rx="6" fill="#ffffff" stroke="#d9c08a"/>
+  <text x="561" y="284" text-anchor="middle" font-size="14" font-weight="600" fill="#17181c">repo/</text>
+  <text x="561" y="302" text-anchor="middle" font-size="12" fill="#5b5e68">JdbcClient · jsonb</text>
+
+  <rect x="264" y="328" width="190" height="52" rx="6" fill="#ffffff" stroke="#d9c08a"/>
+  <text x="359" y="350" text-anchor="middle" font-size="14" font-weight="600" fill="#17181c">ddragon/</text>
+  <text x="359" y="368" text-anchor="middle" font-size="12" fill="#5b5e68">şampiyon, eşya, rün verisi</text>
+
+  <rect x="466" y="328" width="190" height="52" rx="6" fill="#ffffff" stroke="#d9c08a"/>
+  <text x="561" y="350" text-anchor="middle" font-size="14" font-weight="600" fill="#17181c">Zamanlanmış görevler</text>
+  <text x="561" y="368" text-anchor="middle" font-size="12" fill="#5b5e68">lig takibi · haftalık rapor</text>
+
+  <text x="460" y="420" text-anchor="middle" font-size="12.5" fill="#5b5e68">Java2D ile paylaşım kartı (OG) görselleri</text>
+
+  <line x1="400" y1="104" x2="400" y2="146" stroke="#5b5e68" stroke-width="2" marker-end="url(#ok)"/>
+  <text x="412" y="130" font-size="12" fill="#5b5e68" stroke="#ffffff" stroke-width="4" paint-order="stroke">127.0.0.1:8081</text>
+
+  <!-- PostgreSQL -->
+  <rect x="740" y="250" width="180" height="76" rx="8" fill="#eef4ff" stroke="#8fb3f0"/>
+  <text x="830" y="282" text-anchor="middle" font-size="16" font-weight="600" fill="#17181c">PostgreSQL 16</text>
+  <text x="830" y="302" text-anchor="middle" font-size="12.5" fill="#5b5e68">Flyway migration'ları</text>
+  <line x1="680" y1="288" x2="736" y2="288" stroke="#5b5e68" stroke-width="2" marker-end="url(#ok)"/>
+
+  <!-- Riot API -->
+  <rect x="740" y="150" width="180" height="76" rx="8" fill="#fdeef0" stroke="#ef9aa6"/>
+  <text x="830" y="182" text-anchor="middle" font-size="16" font-weight="600" fill="#17181c">Riot Games API</text>
+  <text x="830" y="202" text-anchor="middle" font-size="12.5" fill="#5b5e68">match-v5 · league-v4 · …</text>
+  <line x1="680" y1="188" x2="736" y2="188" stroke="#5b5e68" stroke-width="2" marker-end="url(#ok)"/>
+  <text x="708" y="180" text-anchor="middle" font-size="12" fill="#5b5e68" stroke="#ffffff" stroke-width="4" paint-order="stroke">20/sn</text>
+
+  <!-- Bildirimler -->
+  <rect x="740" y="360" width="180" height="76" rx="8" fill="#f1f8f1" stroke="#9fcf9f"/>
+  <text x="830" y="392" text-anchor="middle" font-size="16" font-weight="600" fill="#17181c">Bildirimler</text>
+  <text x="830" y="412" text-anchor="middle" font-size="12.5" fill="#5b5e68">Discord webhook · Telegram</text>
+  <line x1="680" y1="398" x2="736" y2="398" stroke="#5b5e68" stroke-width="2" marker-end="url(#ok)"/>
+
+  <text x="40" y="510" font-size="13" fill="#5b5e68">Hepsi tek bir Ubuntu ev sunucusunda, Docker Compose ile çalışıyor.</text>
+</svg>
