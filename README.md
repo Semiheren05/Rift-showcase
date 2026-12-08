@@ -12,6 +12,14 @@ Rift, Riot Games API'si üzerine kurduğum Türkçe bir League of Legends istati
 
 Bu repo projenin vitrini. Kaynak kod burada yer almıyor; site canlıda çalışıyor ve aşağıda özellikler, mimari ve teknik kararlar var.
 
+## İlk 2 hafta
+
+<p align="center">
+  <img src="docs/img/istatistik.png" alt="Rift'in ilk 2 haftası: 200'den fazla tekil ziyaretçi ve 9.200'den fazla sayfa görüntüleme" width="600">
+</p>
+
+Rift 22 Kasım 2026'da yayına girdi. İlk iki haftada, sunucunun Nginx loglarından botlar ayıklanarak yapılan kaba bir ölçüme göre 200'den fazla tekil ziyaretçiye ulaştı. Bu sayılar kesin değil: bazı botlar kendini tanıtmıyor ve o dönemde loglar başka bir sitemle ortaktı. Bu yüzden 7 Aralık'tan itibaren Rift kendi ziyaret istatistiklerini tutuyor (aşağıda "Son yenilikler").
+
 ## Özellikler
 
 - **Sihirdar arama:** Riot ID (`Ad#ETİKET`) ile 15 bölgede arama. Profilde Tek/Çift ve Esnek dereceleri, şampiyon ustalığı ve kayıtlı maçlardan şampiyon istatistikleri.
