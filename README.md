@@ -35,6 +35,15 @@ Rift 22 Kasım 2026'da yayına girdi. İlk iki haftada, sunucunun Nginx logları
 - **Şampiyon tier listesi ve lider tablosu:** Tier listesi kendi veritabanımdaki maçlardan hesaplanıyor; lider tablosu Challenger, Büyük Usta ve Usta liglerini gösteriyor.
 - **Paylaşım kartları:** Profil ve lig bağlantıları Discord, WhatsApp ya da LinkedIn'e atılınca 1200×630 boyutunda bir önizleme görseli çıkıyor. Görseller sunucuda Java2D ile çiziliyor.
 
+## Son yenilikler
+
+**Aralık 2026**
+
+- **Kendi ziyaret istatistikleri:** Rift artık sayfa ziyaretlerini ve profil aramalarını kendi veritabanında sayıyor. Botlar, statik dosyalar, hata sayfaları ve sayfa içinden yüklenen parçalar sayılmıyor. IP adresi saklanmıyor: tekil ziyaretçiyi ayırt etmek için IP ve tarayıcı bilgisi, o günün tarihiyle birlikte SHA-256'dan geçirilip kısaltılıyor. Kayıtlar 400 gün sonra siliniyor ve gizlilik sayfası buna göre güncellendi.
+- **İstatistik API'si:** Bu veriler, `semiheren.com`'daki yönetim panelimde gösterilmek üzere `/api/stats` ucundan JSON olarak sunuluyor. Uç bir anahtarla korunuyor, anahtar yanlışsa varlığını belli etmemek için 404 dönüyor ve CORS yalnızca semiheren.com'a açık.
+- **Botlar Riot kotası harcamıyor:** Arama motoru botları maç geçmişlerindeki oyuncu linklerini takip edip binlerce profil açıyor, her biri Riot API'ye istek demek oluyordu. Kota bitince gerçek kullanıcılar da hata görüyordu. Artık bir bot Rift'te kayıtlı olmayan bir profili açmaya çalışırsa Riot'a hiç gidilmeden 404 dönüyor. Kayıtlı profiller ise bağlantı önizlemeleri için çalışmaya devam ediyor.
+- **Yalnızca ana sayfalar dizinleniyor:** Oyuncu sayfaları `robots.txt`'te taramaya kapatıldı ve `noindex` ile işaretlendi. Sitemap'te yalnızca ana sayfa, tier listesi ve lider tabloları var.
+
 ## Mimari
 
 <p align="center">
@@ -63,7 +72,9 @@ Uygulama katmanlara ayrılmış tek bir Spring Boot servisi:
 
 **Gizli bilgi saklanmıyor:** Arkadaş Ligi'nin yönetici anahtarı veritabanında SHA-256 özeti olarak tutuluyor. Discord bildirimlerinde `@everyone` gibi etiketler kapalı ve yalnızca `discord.com/api/webhooks/...` adresleri kabul ediliyor.
 
-**SEO:** Her sayfada özel başlık, açıklama, canonical adres ve Open Graph etiketleri var. `sitemap.xml` ve `robots.txt` dinamik üretiliyor; profil sayfaları için `ProfilePage` yapılandırılmış verisi ve yapay zekâ asistanları için `llms.txt` var. Canlı oyun ve lig sayfaları bilinçli olarak dizine kapalı.
+**SEO ve botlar:** Her sayfada özel başlık, açıklama, canonical adres ve Open Graph etiketleri var. `sitemap.xml` ve `robots.txt` dinamik üretiliyor; yapay zekâ asistanları için `llms.txt` var. İlk sürümde oyuncu profilleri de sitemap'teydi. Botların bu sayfaları tarayıp Riot kotasını bitirdiğini görünce profilleri dizinden çıkardım ve yalnızca ana sayfaları bıraktım. Oyuncu adı aramalarından gelebilecek trafiği, sitenin gerçek kullanıcılar için çalışır kalmasına tercih etmedim.
+
+**Ölçüm için harici analitik aracı kullanmadım:** Google Analytics çerez bırakıyor ve KVKK gereği onay bandı gerektiriyor. Ziyaretleri kendi veritabanımda, IP adresi saklamadan sayıyorum. Böylece veriler bende kalıyor ve kendi yönetim panelimde gösterebiliyorum.
 
 ## Teknolojiler
 
